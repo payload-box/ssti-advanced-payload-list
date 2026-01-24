@@ -9,8 +9,6 @@
 
 **Comprehensive Server-Side Template Injection (SSTI) Security Testing Payload Collection**
 
-[English](#english) | [Türkçe](README.tr.md)
-
 </div>
 
 ---
